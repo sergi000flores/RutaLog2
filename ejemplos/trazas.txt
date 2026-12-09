@@ -1,0 +1,13 @@
+Dijkstra: 11 km · Almacén central → Hub Norte → Hub Centro → Punto Río
+Almacén central|0|—|Hub Sur ∞ → 7 · Hub Oriente ∞ → 6 · Hub Norte ∞ → 4
+Hub Norte|4|Almacén central|Hub Centro ∞ → 7
+Hub Oriente|6|Almacén central|Zona industrial ∞ → 8
+Hub Sur|7|Almacén central|
+Hub Centro|7|Hub Norte|Punto Río ∞ → 11
+Zona industrial|8|Hub Oriente|Punto Parque ∞ → 11
+Punto Río|11|Hub Centro|
+RL-1002|1084276089|57|RL-1002|True
+RL-1001|1033943232|0|RL-1001|True
+RL-1012|1453236612|4|RL-1012|True
+ZZ-9999|1412025188|36|RL-1034|False
+Cierre Almacén central–Hub Norte: 13 km.

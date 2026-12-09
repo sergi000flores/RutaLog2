@@ -1,0 +1,30 @@
+OK HE01 | Montículo vacío: ver y extraer
+OK HE02 | Actualizar, retirar y rechazar referencia caducada
+OK HE03 | 100,000 elementos; extraer en orden y volver a usar
+OK PI01 | LIFO y lectura de pila vacía
+OK HA01 | Colisión, traza, duplicado y preservación de la cadena al borrar
+OK HA02 | 100,000 guías; expansión, recuperación, contracción y ausente
+OK DI01 | Camino de 11 km y traza con costos no decrecientes
+OK DI02 | Tramo cerrado altera la solución y se puede reabrir
+OK DI03 | Destino aislado y origen igual a destino
+OK DI04 | Peso cero permitido; peso negativo y nodos fuera de red rechazados
+OK DI05 | 20,000 nodos: reconstrucción recursiva y distancias superiores a int
+OK DI06 | Aislar un vértice intermedio conserva sus tramos y cierres al quitar el aislamiento
+OK DI07 | Reinicio conserva vértices, tramos, aislamiento y referencias de envíos
+OK DI08 | Menor distancia primero y menos tramos en caso de empate
+OK OR01 | QuickSort y MergeSort contra referencia en entradas ordenadas, inversas, repetidas y aleatorias
+OK OR02 | Separación de peso, CP y urgencia con desempate por turno
+OK AL01 | Express primero; FIFO con empate y registro normalizado
+OK AL02 | Capacidad insuficiente conserva cola, catálogo y carga
+OK AL03 | Edición vuelve a priorizar; baja elimina y deshacer recupera
+OK AL04 | Despacho, entrega y reversión actualizan masa y estado
+OK AL05 | Validación de guía duplicada, CP, peso y cola vacía
+OK AL06 | Reinicio recupera índice, cola, carga, bitácora y pila
+OK AL07 | Error al guardar revierte tanto un despacho como un deshacer
+OK AL08 | Despacho por guía mantiene la cabecera global y se puede deshacer
+OK VI01 | El viaje toma carga del origen y de las paradas, con unidad local y capacidad válida
+OK VI02 | La ubicación, el avance y la salida de varias guías sobreviven al reinicio y se revierten juntos
+OK VI03 | Una falla de persistencia revierte toda la carga de un viaje
+OK VI04 | Una flota guardada antes de incorporar ubicaciones conserva su carga pendiente
+OK VI05 | Un viaje guardado con el recorrido completo omite las paradas sin carga
+Resultado: 29/29 aprobadas.

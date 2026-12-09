@@ -1,0 +1,6 @@
+.vs/
+**/bin/
+**/obj/
+*.suo
+*.user
+ejecutable-win-x64/
